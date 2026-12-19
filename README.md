@@ -1,6 +1,6 @@
 # TIC 259784884 — a new eccentric eclipsing binary
 
-Discovered by **Emil van Dam** in archival TESS photometry. Submitted to AAVSO VSX on 19 December 2026.
+Discovered by **Emil van Dam** in archival TESS photometry. Reported to the AAVSO VSX team by email on 19 December 2026; not yet submitted to VSX.
 
 ![Phase plot](TIC259784884_VSX_phase_plot.png)
 
@@ -23,7 +23,7 @@ Discovered by **Emil van Dam** in archival TESS photometry. Submitted to AAVSO V
 
 ## Status
 - Not listed as variable in VSX, GCVS, ASAS-SN, Gaia DR3 variability, SIMBAD or ADS (checked 19 Dec 2026).
-- VSX submission: pending.
+- VSX submission: not yet made (waiting for a VSX account).
 
 ## Data credits
 TESS (Ricker et al. 2014); Gaia DR3 (Gaia Collaboration 2023).
