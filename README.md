@@ -1,2 +1,27 @@
-# TIC259784884-eclipsing-binary
-New eccentric eclipsing binary found in archival TESS data (P = 28.63 d)
+# TIC 259784884 — a new eccentric eclipsing binary
+
+Discovered by **Emil van Dam** in archival TESS photometry. Submitted to AAVSO VSX on 19 December 2026.
+
+![Phase plot](TIC259784884_VSX_phase_plot.png)
+
+## The star
+| | |
+|---|---|
+| Names | TIC 259784884, UCAC4 143-216099, Gaia DR3 6403954258773075328, 2MASS J21342855-6134581 |
+| Position (J2000) | 21 34 28.55, −61 34 58.2 (Indus) |
+| Type | EA (detached eclipsing binary) |
+| Period | 28.63463 d |
+| Epoch of primary minimum | BJD 2458347.1840 |
+| Range (TESS band) | 11.54 – 11.57 mag; secondary minimum 11.546 |
+
+## Why it's interesting
+- The secondary eclipse sits at phase **0.670**, not 0.5, so the orbit is eccentric (e cos ω ≈ 0.27).
+- This independently matches the Gaia DR3 spectroscopic orbit of the star (P = 28.650 ± 0.012 d, e = 0.442 ± 0.021, ω = 57.4°).
+- Data: TESS SPOC 2-min light curves, sectors 1, 67, 101–105 (2018–2026), with 4 primary and 7 secondary eclipses.
+
+## Status
+- Not listed as variable in VSX, GCVS, ASAS-SN, Gaia DR3 variability, SIMBAD or ADS (checked 19 Dec 2026).
+- VSX submission: pending.
+
+## Data credits
+TESS (Ricker et al. 2014); Gaia DR3 (Gaia Collaboration 2023).
