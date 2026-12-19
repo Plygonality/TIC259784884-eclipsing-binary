@@ -19,6 +19,8 @@ Discovered by **Emil van Dam** in archival TESS photometry. Submitted to AAVSO V
 - This independently matches the Gaia DR3 spectroscopic orbit of the star (P = 28.650 ± 0.012 d, e = 0.442 ± 0.021, ω = 57.4°).
 - Data: TESS SPOC 2-min light curves, sectors 1, 67, 101–105 (2018–2026), with 4 primary and 7 secondary eclipses.
 
+![Eclipses compared with the Gaia orbit](1_TIC259784884_eclipses_vs_Gaia_orbit.png)
+
 ## Status
 - Not listed as variable in VSX, GCVS, ASAS-SN, Gaia DR3 variability, SIMBAD or ADS (checked 19 Dec 2026).
 - VSX submission: pending.
