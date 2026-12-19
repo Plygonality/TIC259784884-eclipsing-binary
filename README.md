@@ -4,7 +4,7 @@ Discovered by **Emil van Dam** in archival TESS photometry. Submitted to AAVSO V
 
 ![Phase plot](TIC259784884_VSX_phase_plot.png)
 
-## The star
+## The star 
 | | |
 |---|---|
 | Names | TIC 259784884, UCAC4 143-216099, Gaia DR3 6403954258773075328, 2MASS J21342855-6134581 |
