@@ -1,6 +1,6 @@
-# TIC 259784884 — a new eccentric eclipsing binary
+# TIC 259784884: an eccentric eclipsing binary
 
-Discovered by **Emil van Dam** in archival TESS photometry. Reported to the AAVSO VSX team by email on 19 December 2026; not yet submitted to VSX.
+Two of its eclipses were posted on ExoFOP in 2019 as single events (TIC 259784884.01 and .02), without a period. Emil van Dam found the 28.63-day period in archival TESS photometry and linked the eclipses to Gaia's orbit. Reported to the AAVSO VSX team by email on 19 December 2026; not yet submitted to VSX.
 
 ![Phase plot](TIC259784884_VSX_phase_plot.png)
 
